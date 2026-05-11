@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "fastapi-sqlite-todo-api",
+      "title": "FastAPI + SQLite Persistent Todo API",
+      "description": "Building a persistent Todo REST API with FastAPI and SQLite",
+      "path": "assignments/fastapi-sqlite-todo-api",
+      "dueDate": "2026-05-18",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        },
+        {
+          "name": "Dependencies",
+          "file": "requirements.txt",
+          "type": "txt"
+        }
+      ]
     }
   ]
 }
